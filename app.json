@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "M-Pesa Reader",
+    "slug": "mpesa-reader",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-sqlite"
+    ],
+    "icon": "./assets/icon.png",
+"splash": {
+  "image": "./assets/splash-icon.png",
+  "resizeMode": "contain",
+  "backgroundColor": "#0F2A1D"
+},
+    "android": {
+      "package": "com.karani.mpesareader",
+      "adaptiveIcon": {
+  "foregroundImage": "./assets/adaptive-icon.png",
+  "monochromeImage": "./assets/adaptive-icon-mono.png",
+  "backgroundColor": "#0F2A1D"
+},
+      "permissions": [
+        "READ_SMS"
+      ]
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ec0c08c1-6929-40ec-a46e-0005af0bed72"
+      }
+    }
+  }
+}
